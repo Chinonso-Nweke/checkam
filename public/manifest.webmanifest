@@ -1,0 +1,11 @@
+{
+  "name": "CheckAm",
+  "short_name": "CheckAm",
+  "description": "Is this message a scam? Paste it and find out.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1b2b",
+  "theme_color": "#0b1b2b",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }],
+  "share_target": { "action": "/", "method": "GET", "params": { "title": "title", "text": "text", "url": "url" } }
+}
