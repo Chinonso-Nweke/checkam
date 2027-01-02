@@ -9,7 +9,7 @@ Paste a suspicious text, WhatsApp message, email or link and CheckAm tells you i
 ## Run / test
 ```
 cd public && python3 -m http.server 3300      # open http://localhost:3300
-node tests/engine.test.js                      # 16 scams, 10 normal messages
+node tests/engine.test.js                      # 130 messages: 65 scams, 65 normal, 26 in Pidgin
 NODE_PATH=$(npm root -g) node tests/ui.test.js # needs the server above and Playwright
 ```
 Deploy: any static host. On Vercel use the `public` folder (see `vercel.json`).
